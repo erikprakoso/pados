@@ -1,0 +1,31 @@
+<variant
+    name="release"
+    package="io.flutter.plugins.urllauncher"
+    minSdkVersion="21"
+    targetSdkVersion="21"
+    mergedManifest="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml"
+    manifestMergeReport="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/outputs/logs/manifest-merger-release-report.txt"
+    proguardFiles="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/intermediates/default_proguard_files/global/proguard-android.txt-8.7.0"
+    partialResultsDir="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/intermediates/lint_partial_results/release/lintAnalyzeRelease/out">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src/main/AndroidManifest.xml"
+        javaDirectories="src/main/java:src/release/java:src/main/kotlin:src/release/kotlin"
+        resDirectories="src/main/res:src/release/res"
+        assetsDirectories="src/main/assets:src/release/assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/intermediates/javac/release/compileReleaseJavaWithJavac/classes:/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/intermediates/compile_r_class_jar/release/generateReleaseRFile/R.jar"
+      type="MAIN"
+      applicationId="io.flutter.plugins.urllauncher"
+      generatedSourceFolders="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/generated/ap_generated_sources/release/out:/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/generated/source/buildConfig/release"
+      generatedResourceFolders="/Users/erikprakoso/Work/Personal/project/pados/build/url_launcher_android/generated/res/resValues/release"
+      desugaredMethodsFiles="/Users/erikprakoso/.gradle/caches/8.10.2/transforms/7f66021954626c8425a65e35f28c3c94/transformed/D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>
